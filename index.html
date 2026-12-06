@@ -197,13 +197,10 @@
 
 <script>
   // ---- Settings -----------------------------------------------------------
-  // FormSubmit (formsubmit.co) emails each submission to the address below.
-  // Replace YOUR_EMAIL_HERE with the address that should receive submissions.
-  // After you confirm FormSubmit's one-time activation email, you can swap the
-  // address for the random alias FormSubmit gives you, so your email address
-  // isn't visible in the page source.
-  const NOTIFY_TO = "sastern@gmail.com";
-  const NOTIFY_ENDPOINT = "https://formsubmit.co/ajax/" + NOTIFY_TO;
+  // Web3Forms (web3forms.com) emails each submission to the address the
+  // access key below was created for. The key is safe to keep in public code.
+  const WEB3FORMS_ACCESS_KEY = "6daf4bf1-5dda-4a1e-87b1-a8ecdb022c07";
+  const NOTIFY_ENDPOINT = "https://api.web3forms.com/submit";
   const PROPERTY = "201 Cadillac Cove, Cedar Park, TX 78613";
   const RENT = "$2,300";
   // -------------------------------------------------------------------------
@@ -271,10 +268,10 @@
     }) + " (Central)";
 
     const payload = {
-      _subject: `Qualification acknowledgment signed: ${v.fullName} – 201 Cadillac Cove`,
-      _template: "table",
-      _replyto: v.email,
-      _captcha: "false",
+      access_key: WEB3FORMS_ACCESS_KEY,
+      subject: `Qualification acknowledgment signed: ${v.fullName} – 201 Cadillac Cove`,
+      from_name: "201 Cadillac Cove qualification form",
+      replyto: v.email,
       "Property": PROPERTY,
       "Monthly rent": RENT,
       "Full legal name": v.fullName,
@@ -297,7 +294,7 @@
         body: JSON.stringify(payload)
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok || String(data.success) === "false") throw new Error(data.message || "Submission failed");
+      if (!res.ok || data.success === false) throw new Error(data.message || "Submission failed");
       document.getElementById("successName").textContent = v.fullName;
       document.getElementById("formCard").hidden = true;
       document.getElementById("successCard").hidden = false;
