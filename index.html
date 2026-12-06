@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tenant Qualification Requirements – 201 Cadillac Cove</title>
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --ink: #1d2430;
+    --muted: #5b6573;
+    --line: #dfe3e8;
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --accent: #1f5f8b;
+    --accent-dark: #174a6c;
+    --error: #b42318;
+    --ok: #1a7f4b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.55;
+    font-size: 16px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 18px 64px; }
+  header { margin-bottom: 20px; }
+  .eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 12px; color: var(--muted); margin: 0 0 6px; }
+  h1 { font-size: 28px; margin: 0 0 14px; line-height: 1.2; }
+  .facts { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 0; padding: 14px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+  .facts div { min-width: 200px; }
+  .facts dt { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  .facts dd { margin: 2px 0 0; font-weight: 600; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 24px 26px; margin-top: 18px; }
+  .intro { color: var(--muted); margin: 0; }
+  h2 { font-size: 18px; margin: 26px 0 8px; }
+  h2:first-child { margin-top: 0; }
+  h2 .num { color: var(--accent); margin-right: 6px; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 6px 0; }
+  .note { font-size: 14px; color: var(--muted); margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .ack-text p { margin: 0 0 12px; }
+  label { display: block; font-weight: 600; margin-bottom: 6px; font-size: 15px; }
+  .req { color: var(--error); }
+  .field { margin-top: 18px; }
+  input[type=text], input[type=email], input[type=tel], input[type=date] {
+    width: 100%; padding: 11px 12px; font: inherit; border: 1px solid #c5ccd5; border-radius: 8px; background: #fff;
+  }
+  input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+  input[readonly] { background: #f1f3f5; color: var(--muted); }
+  .sig { font-family: "Snell Roundhand", "Brush Script MT", "Segoe Script", cursive; font-size: 24px !important; }
+  .hint { font-size: 13px; color: var(--muted); margin-top: 5px; font-weight: 400; }
+  .check { display: flex; gap: 12px; align-items: flex-start; margin-top: 22px; padding: 14px; background: #f7f9fb; border: 1px solid var(--line); border-radius: 8px; }
+  .check input { margin-top: 4px; width: 18px; height: 18px; flex: none; }
+  .check label { font-weight: 400; margin: 0; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+  @media (max-width: 560px) { .row { grid-template-columns: 1fr; } h1 { font-size: 24px; } .card { padding: 20px 18px; } }
+  .err { color: var(--error); font-size: 13px; margin-top: 5px; display: none; }
+  .invalid .err { display: block; }
+  .invalid input { border-color: var(--error); }
+  button {
+    margin-top: 24px; width: 100%; padding: 14px; font: inherit; font-weight: 600; font-size: 16px;
+    color: #fff; background: var(--accent); border: 0; border-radius: 8px; cursor: pointer;
+  }
+  button:hover { background: var(--accent-dark); }
+  button:disabled { opacity: .6; cursor: wait; }
+  .status { margin-top: 14px; font-size: 15px; display: none; }
+  .status.error { display: block; color: var(--error); }
+  .success { text-align: center; padding: 36px 26px; }
+  .success .tick { width: 56px; height: 56px; border-radius: 50%; background: #e3f4ea; color: var(--ok); font-size: 30px; line-height: 56px; margin: 0 auto 14px; }
+  .success h2 { font-size: 22px; margin: 0 0 8px; }
+  .success p { color: var(--muted); margin: 0 0 6px; }
+  .link-btn { background: none; color: var(--accent); width: auto; padding: 8px 4px; text-decoration: underline; margin-top: 14px; }
+  .link-btn:hover { background: none; color: var(--accent-dark); }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 26px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Pre-application disclosure and acknowledgment</p>
+    <h1>Tenant Qualification Requirements</h1>
+    <dl class="facts">
+      <div><dt>Rental property</dt><dd>201 Cadillac Cove, Cedar Park, TX 78613</dd></div>
+      <div><dt>Monthly rent</dt><dd>$2,300</dd></div>
+    </dl>
+  </header>
+
+  <section class="card">
+    <p class="intro">Each prospective adult applicant must review and sign this disclosure before a property showing or receipt of a rental application. No application fee is due at this stage. All applicants must satisfy the following criteria, subject to applicable law.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">1.</span>Credit History</h2>
+    <p>Applicants must have a credit score greater than 650 - your credit will be pulled from Credit agencies as part of the application process. Applicants who do not meet this requirement must satisfy both conditions below.</p>
+    <ul>
+      <li>Provide a qualified co-signer with a credit score greater than 650 who agrees to assume financial responsibility under the lease.</li>
+      <li>Provide financial statements demonstrating at least $13,800 in savings or equivalent liquid assets, maintained throughout the two months immediately preceding the application.</li>
+    </ul>
+
+    <h2><span class="num">2.</span>Income Requirements</h2>
+    <p>Monthly rent must constitute less than 30% of verified gross household income.</p>
+    <ul>
+      <li>Monthly gross income: Greater than $7,666.67 (rounded threshold).</li>
+      <li>Annual gross income: Greater than $92,000.</li>
+      <li>Combined income of household co-applicants is permitted. All qualifying income must be documented and verifiable.</li>
+    </ul>
+
+    <h2><span class="num">3.</span>Eviction History</h2>
+    <p>Applicants must have no prior final eviction judgments, regardless of when the eviction occurred, subject to applicable law.</p>
+
+    <h2><span class="num">4.</span>Outstanding Landlord Debt</h2>
+    <p>Applicants must have no outstanding, legally enforceable debt owed to current or previous landlords. Applicants disputing reported debts must provide corrected documentation from the creditor, reporting agency or applicable court, subject to applicable dispute rights. Legally discharged debts are excluded.</p>
+
+    <h2><span class="num">5.</span>Rental History</h2>
+    <p>Applicants must provide verifiable, positive rental references, including contact information for their current landlord, if applicable. First-time renters without prior rental history may provide alternative documentation demonstrating financial responsibility.</p>
+
+    <h2><span class="num">6.</span>Application Verification</h2>
+    <p>All information provided must be accurate, complete and independently verifiable. Inaccurate, incomplete or falsified information may result in application denial.</p>
+
+    <p class="note">All requirements are applied consistently and in accordance with applicable fair housing laws, including legally required reasonable accommodations.</p>
+  </section>
+
+  <section class="card" id="formCard">
+    <h2>Applicant Acknowledgment</h2>
+    <div class="ack-text">
+      <p>By signing below, I acknowledge that I have been provided the landlord’s tenant selection criteria and have had the opportunity to review them. The tenant selection criteria may include factors such as criminal history, credit history, current income and rental history.</p>
+      <p>I understand that if I do not meet the selection criteria, or if I provide inaccurate or incomplete information, my application may be rejected and my application fee may not be refunded, subject to applicable law.</p>
+      <p>I understand that signing this acknowledgment does not constitute a rental application, a lease agreement, approval for tenancy or a waiver of any legal rights. No application fee is collected by signing this document.</p>
+    </div>
+
+    <form id="ackForm" novalidate>
+      <div class="hp" aria-hidden="true">
+        <label for="_honey">Leave this field empty</label>
+        <input type="text" id="_honey" name="_honey" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="field" data-field="fullName">
+        <label for="fullName">Full legal name <span class="req">*</span></label>
+        <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+        <div class="err">Please enter your full legal name.</div>
+      </div>
+
+      <div class="row">
+        <div class="field" data-field="email">
+          <label for="email">Email address <span class="req">*</span></label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <div class="err">Please enter a valid email address.</div>
+        </div>
+        <div class="field" data-field="phone">
+          <label for="phone">Phone number <span class="req">*</span></label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(512) 555-0123" required>
+          <div class="err">Please enter a valid phone number.</div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field" data-field="signature">
+          <label for="signature">Signature <span class="req">*</span></label>
+          <input type="text" id="signature" name="signature" class="sig" autocomplete="off" required>
+          <div class="hint">Type your full legal name to sign electronically.</div>
+          <div class="err">Your typed signature must match your full legal name.</div>
+        </div>
+        <div class="field">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" readonly>
+        </div>
+      </div>
+
+      <div class="check" data-field="agree">
+        <input type="checkbox" id="agree" name="agree" required>
+        <label for="agree">I have read the Tenant Qualification Requirements and the acknowledgment above, and I agree that typing my name constitutes my electronic signature on this acknowledgment. <span class="req">*</span></label>
+      </div>
+      <div class="err" id="agreeErr" style="margin-left:4px">Please check the box to acknowledge.</div>
+
+      <button type="submit" id="submitBtn">Sign and submit acknowledgment</button>
+      <div class="status" id="status" role="alert"></div>
+      <p class="hint" style="text-align:center;margin-top:12px">Each prospective adult applicant should complete a separate copy.</p>
+    </form>
+  </section>
+
+  <section class="card success" id="successCard" hidden>
+    <div class="tick">✓</div>
+    <h2>Acknowledgment received</h2>
+    <p>Thank you, <strong id="successName"></strong>. Your signed acknowledgment has been sent to the landlord.</p>
+    <p>Signing this acknowledgment is not a rental application. You'll be contacted about next steps.</p>
+    <button type="button" class="link-btn" id="anotherBtn">Submit for another adult applicant</button>
+  </section>
+
+  <footer>201 Cadillac Cove · Cedar Park, TX 78613</footer>
+</div>
+
+<script>
+  // ---- Settings -----------------------------------------------------------
+  // FormSubmit (formsubmit.co) emails each submission to the address below.
+  // Replace YOUR_EMAIL_HERE with the address that should receive submissions.
+  // After you confirm FormSubmit's one-time activation email, you can swap the
+  // address for the random alias FormSubmit gives you, so your email address
+  // isn't visible in the page source.
+  const NOTIFY_TO = "sastern@gmail.com";
+  const NOTIFY_ENDPOINT = "https://formsubmit.co/ajax/" + NOTIFY_TO;
+  const PROPERTY = "201 Cadillac Cove, Cedar Park, TX 78613";
+  const RENT = "$2,300";
+  // -------------------------------------------------------------------------
+
+  const form = document.getElementById("ackForm");
+  const dateInput = document.getElementById("date");
+  const statusEl = document.getElementById("status");
+  const btn = document.getElementById("submitBtn");
+
+  function todayISO() {
+    const d = new Date();
+    const pad = n => String(n).padStart(2, "0");
+    return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  }
+  dateInput.value = todayISO();
+
+  const norm = s => s.trim().replace(/\s+/g, " ").toLowerCase();
+
+  function setInvalid(name, bad) {
+    const el = document.querySelector(`[data-field="${name}"]`);
+    if (el) el.classList.toggle("invalid", bad);
+    if (name === "agree") document.getElementById("agreeErr").style.display = bad ? "block" : "none";
+  }
+
+  function validate() {
+    const v = {
+      fullName: form.fullName.value.trim(),
+      email: form.email.value.trim(),
+      phone: form.phone.value.trim(),
+      signature: form.signature.value.trim(),
+      agree: form.agree.checked
+    };
+    const checks = {
+      fullName: v.fullName.length >= 3 && /\s/.test(v.fullName),
+      email: /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.email),
+      phone: v.phone.replace(/\D/g, "").length >= 10,
+      signature: v.signature.length > 0 && norm(v.signature) === norm(v.fullName),
+      agree: v.agree
+    };
+    let ok = true;
+    for (const k in checks) { setInvalid(k, !checks[k]); if (!checks[k]) ok = false; }
+    return ok ? v : null;
+  }
+
+  // Clear an error as soon as the person fixes the field
+  form.addEventListener("input", e => {
+    const wrap = e.target.closest("[data-field]");
+    if (wrap && wrap.classList.contains("invalid")) validate();
+  });
+  form.agree.addEventListener("change", () => { if (form.agree.checked) setInvalid("agree", false); });
+
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    statusEl.className = "status";
+    if (form._honey.value) return; // bot
+    const v = validate();
+    if (!v) {
+      const first = document.querySelector(".invalid input");
+      if (first) first.focus();
+      return;
+    }
+
+    const submittedAt = new Date().toLocaleString("en-US", {
+      timeZone: "America/Chicago", dateStyle: "full", timeStyle: "short"
+    }) + " (Central)";
+
+    const payload = {
+      _subject: `Qualification acknowledgment signed: ${v.fullName} – 201 Cadillac Cove`,
+      _template: "table",
+      _replyto: v.email,
+      _captcha: "false",
+      "Property": PROPERTY,
+      "Monthly rent": RENT,
+      "Full legal name": v.fullName,
+      "Email address": v.email,
+      "Phone number": v.phone,
+      "Signature (typed)": v.signature,
+      "Date signed": dateInput.value,
+      "Submitted": submittedAt,
+      "Acknowledged criteria": "1. Credit history (score > 650, or co-signer > 650 AND $13,800 savings held 2 months); 2. Income (gross > $7,666.67/mo, $92,000/yr; household combined OK); 3. No final eviction judgments; 4. No outstanding enforceable landlord debt; 5. Verifiable positive rental references; 6. Accurate, verifiable information",
+      "Acknowledgment": "Applicant checked: \"I have read the Tenant Qualification Requirements and the acknowledgment above, and I agree that typing my name constitutes my electronic signature on this acknowledgment.\"",
+      "Browser": navigator.userAgent
+    };
+
+    btn.disabled = true;
+    btn.textContent = "Submitting…";
+    try {
+      const res = await fetch(NOTIFY_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || String(data.success) === "false") throw new Error(data.message || "Submission failed");
+      document.getElementById("successName").textContent = v.fullName;
+      document.getElementById("formCard").hidden = true;
+      document.getElementById("successCard").hidden = false;
+      document.getElementById("successCard").scrollIntoView({ behavior: "smooth", block: "center" });
+    } catch (err) {
+      statusEl.textContent = "Sorry, your acknowledgment couldn't be sent. Please check your connection and try again.";
+      statusEl.className = "status error";
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "Sign and submit acknowledgment";
+    }
+  });
+
+  document.getElementById("anotherBtn").addEventListener("click", () => {
+    form.reset();
+    dateInput.value = todayISO();
+    document.querySelectorAll(".invalid").forEach(el => el.classList.remove("invalid"));
+    document.getElementById("agreeErr").style.display = "none";
+    document.getElementById("successCard").hidden = true;
+    document.getElementById("formCard").hidden = false;
+    document.getElementById("fullName").focus();
+  });
+</script>
+</body>
+</html>
